@@ -1,3 +1,0 @@
-## AutoPy
-
-### Table of Contents
