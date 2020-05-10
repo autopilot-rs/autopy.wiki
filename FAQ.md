@@ -12,6 +12,6 @@ import PIL.Image
 
 bmp = autopy.bitmap.capture_screen()
 width, height = int(round(bmp.width * bmp.scale)), int(round(bmp.height * bmp.scale))
-img = PIL.Image.frombytes('RGBA', (width, height), bytes(bmp))
+img = PIL.Image.frombytes('RGB', (width, height), bytes(bmp))
 ```
 
