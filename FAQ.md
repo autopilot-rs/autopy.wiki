@@ -1,5 +1,7 @@
 ## AutoPy
 
+See also: the [autopilot-rs FAQ](https://github.com/autopilot-rs/autopilot-rs/wiki/FAQ).
+
 ### FAQ
 
 #### How do I get access to the raw buffer in an AutoPy bitmap?
